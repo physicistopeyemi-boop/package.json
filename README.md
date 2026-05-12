@@ -1,1 +1,10 @@
 # package.json
+{
+  "name": "smart-job-platform",
+  "version": "1.0.0",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
